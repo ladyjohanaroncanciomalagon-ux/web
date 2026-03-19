@@ -1,0 +1,54 @@
+body{
+    background-color: rgb(161, 226, 244);
+    background-image: linear-gradient(rgb(247, 137, 137),rgb(245, 245, 163),rgb(134, 247, 134),blue);
+    background-size: 100%;
+    background-image: url(fondo1.avif)
+    }
+
+    h1{
+    color: rgb(23, 0, 0);
+    }
+
+    h2{
+    color: rgb(66, 42, 11);
+    }
+
+    h3{
+    color: rgb(2, 131, 88);
+    }
+
+    h4{
+    color: rgb(163, 112, 210);
+    }
+
+    h5{
+    color: rgb(207, 73, 73);
+}
+div{
+
+    background-color: rgb(245, 234, 205);
+    border: 3px solid rgb(7, 7, 7);
+    padding: 4%;
+    margin-top: 5%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.cajalista{
+background-color: rgb(252, 238, 208);
+    border: 3px solid rgb(5, 5, 5);
+
+}
+
+p{
+    text-align: center;
+}
+
+
+h6{
+color: yellow;
+}
+img{
+width: 50%;
+border: rgb(79, 79, 147);
+}
